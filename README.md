@@ -28,7 +28,7 @@ I am a passionate aspiring developer from Lalibela, Ethiopia. My mission is to b
 
 ---
 
-## 📅 6-Month Roadmap (2025)
+## 📅 6-Month Roadmap (2026)
 - [ ] Month 1-2: Master HTML, CSS, and Modern JavaScript (ES6+).
 - [ ] Month 3: Deep dive into React.js & Tailwind CSS.
 - [ ] Month 4: Backend development with Node.js, Express, and MongoDB.
